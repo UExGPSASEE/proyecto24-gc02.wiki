@@ -1,1 +1,2 @@
-Welcome to the proyecto24-gc02 wiki!
+Bienvenidos al proyecto24-gc02 wiki!
+
