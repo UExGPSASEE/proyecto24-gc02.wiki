@@ -1,7 +1,7 @@
-| Fecha | Participantes|Profesor | Objetivos |Decisiones|
+| Fecha | Participantes | Profesor | Objetivos |Decisiones|
 | --- | --- |---|---|---|
-| 11/09 |Victor Tellez  Javier Jimenez   Mario Sequedo |Javier Berrocal| Inicio Proyeto | Eleccion del proceo de desarrollo |
-| 18/09 |Victor Tellez Javier Jimenez  Mario Sequedo|Javier Berrocal | Inicio Proyeto | Eleccion del proceo de desarrollo |
-| 25/09 |Victor Tellez Javier Jimenez  Mario Sequedo|Javier Berrocal | Inicio Proyeto | Eleccion del proceo de desarrollo |
-| 2/10 |Victor Tellez Javier Jimenez  Mario Sequedo|Javier Berrocal | Inicio Proyeto | Eleccion del proceo de desarrollo |
-| 9/10 |Victor Tellez Javier Jimenez  Mario Sequedo |Javier Berrocal| Inicio Proyeto | Eleccion del proceo de desarrollo |
+| 11/09 |Victor Tellez , Javier Jiménez ,Mario Sequedo |Javier Berrocal| Inicio Proyecto | Elección del proceso de desarrollo |
+| 18/09 |Victor Tellez, Javier Jiménez  Mario Sequedo| Javier Berrocal | Resolución Dudas | Aplicación de las conclusiones al proyecto |
+| 25/09 |Victor Tellez ,Javier Jiménez , Mario Sequedo| Javier Berrocal | Resolución Dudas | Aplicación de las conclusiones al proyecto |
+| 2/10 |Victor Tellez, Javier Jiménez , Mario Sequedo| Jose Manuel | Resolución Dudas | Aplicación de las conclusiones al proyecto |
+| 9/10 |Victor Tellez, Javier Jiménez , Mario Sequedo |Javier Berrocal| Resolución Dudas | Aplicación de las conclusiones al proyecto |
