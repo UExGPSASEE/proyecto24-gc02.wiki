@@ -6,4 +6,5 @@
 | 2/10 |Victor Tellez, Javier Jiménez , Mario Sequedo| José Manuel García | Tamaño a abordar  del proyecto| Resolución Dudas | Aplicación de las conclusiones al proyecto |
 | 9/10 |Victor Tellez, Javier Jiménez , Mario Sequedo| Javier Berrocal | Problemas obtenidos a la hora de realizar el proyecto |Explicación del problema surgido |Espera a la corrección de la practica 1 para continuar y comenzar la solución los errores y poder avanzar con la practica 2 |
 | 16/10 |Victor Tellez, Javier Jiménez , Mario Sequedo| Javier Berrocal |Como rellenar las tablas para poder realizar correctamente la planificación, como habría que realizar la planificación |Resolución de Dudas |Finalizar la practica 1 para poder llevar a cabo las tareas de la practica 2|
-| 23/10 | Victor Tellez, Javier Jiménez , Mario Sequedo | Profesor |Como utilizar jira en UP| Finalizar la practica 2 |Distribución de tareas e utilización de jira|
+| 23/10 | Victor Tellez, Javier Jiménez , Mario Sequedo | Javier Berrocal |-| - |No hubo reunion|
+| 30/10 | Victor Tellez, Javier Jiménez , Mario Sequedo | Javier Berrocal |-| -|-|
