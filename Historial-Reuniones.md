@@ -8,5 +8,5 @@
 | 16/10 |Victor Tellez, Javier Jiménez , Mario Sequedo| Javier Berrocal |Como rellenar las tablas para poder realizar correctamente la planificación, como habría que realizar la planificación |Resolución de Dudas |Finalizar la practica 1 para poder llevar a cabo las tareas de la practica 2|
 | 23/10 | Victor Tellez, Javier Jiménez , Mario Sequedo | Javier Berrocal |-| - |No hubo reunion|
 | 30/10 | Victor Tellez, Javier Jiménez , Mario Sequedo | Javier Berrocal |Dudas acerca de ramas y commits| Resolver las dudas obtenidas para tener un buen desarrollo del proyecto |Continuación con el desarrollo del proyecto aplicando las respuestas obtenidas|
-| 06/11 | Victor Tellez, Javier Jiménez , Mario Sequedo | Javier Berrocal |Dudas gestión proyecto| Resolver dudas| Continuación con el desarrollo del proyecto aplicando las respuestas obtenidas|
+| 06/11 | Victor Tellez, Javier Jiménez , Mario Sequedo | Javier Berrocal |Dudas gestión proyecto, Dudas corrección practica 2| Resolver dudas| Continuación con el desarrollo del proyecto aplicando las respuestas obtenidas|
 | 13/11 | Victor Tellez| Javier Berrocal | Dudas Jira, commit y estructuración del proyecto| Concretar si los pasos realizados son correctos| Continuación con el desarrollo del proyecto aplicando las respuestas obtenidas|
