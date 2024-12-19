@@ -2,6 +2,7 @@ Bienvenidos al proyecto24-gc02 wiki!
 En esta Wiki podrás encontrar toda la información relativa al desarrollo de nuestro proyecto.
 
 **REVISAR**
+
 Todas las decisiones tomadas deben ser justificadas, como la duración de la iteración, la distribución de tareas, la tipología de los requisitos
 
 Se indica el modelo de proceso a seguir, pero no se detalla cómo se adapta. Además, sería conveniente añadir un diagrama con el flujo del proceso de desarrollo concreto a seguir.
