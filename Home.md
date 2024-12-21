@@ -26,8 +26,4 @@ En general a la práctica le falta bastante trabajo. Algunos de los aspectos mas
 
 - No se entrega planificacion detallada de los sprints
 
-- No se proporciona informacion sobre las imputaciones y las posibles desviaciones sobre la planificación. Muchas tareas cerradas no tienen imputacion
-
-- Muchos problemas en los commits, algunas ramas no se han integrado, otras directamente a main,…
-
-- Muchas tareas en Jira no están vinculadas con commits en Git
+- No se proporciona información sobre las imputaciones y las posibles desviaciones sobre la planificación. Muchas tareas cerradas no tienen imputacion
