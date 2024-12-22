@@ -1,19 +1,8 @@
 Bienvenidos al proyecto24-gc02 wiki!
 En esta Wiki podrás encontrar toda la información relativa al desarrollo de nuestro proyecto.
 
-**PRACTICA 1 REVISAR**
-
-Todas las decisiones tomadas deben ser justificadas, como la duración de la iteración, la distribución de tareas, la tipología de los requisitos
-
-Se indica el modelo de proceso a seguir, pero no se detalla cómo se adapta. Además, sería conveniente añadir un diagrama con el flujo del proceso de desarrollo concreto a seguir.
-
-No se incluye información sobre la distribución del aprovechamiento ni de la distribución de tareas
-
 
 **PRACTICA  3 REVISAR**
-
-
-En general a la práctica le falta bastante trabajo. Algunos de los aspectos mas relevantes:
 
 -No se incluyen en la memoria detalles sobre el proceso de trabajo seguido, informes de Jira sobre las imputaciones, ni indicaciones de los procesos de integración continua
 
