@@ -10,7 +10,6 @@
 | 30/10 | Victor Tellez, Javier Jiménez , Mario Sequedo | Javier Berrocal |Dudas acerca de ramas y commits| Resolver las dudas obtenidas para tener un buen desarrollo del proyecto |Continuación con el desarrollo del proyecto aplicando las respuestas obtenidas|
 | 06/11 | Victor Tellez, Javier Jiménez , Mario Sequedo | Javier Berrocal |Dudas gestión proyecto, Dudas corrección practica 2| Resolver dudas| Continuación con el desarrollo del proyecto aplicando las respuestas obtenidas|
 | 13/11 | Victor Tellez| Javier Berrocal | Dudas Jira, commit y estructuración del proyecto| Concretar si los pasos realizados son correctos| Continuación con el desarrollo del proyecto aplicando las respuestas obtenidas|
-| 20/11 | Victor Tellez, Javier Jiménez , Mario Sequedo| |  | |
-| 27/11 | Victor Tellez, Javier Jiménez , Mario Sequedo| |  | |
-| 4/12 | Victor Tellez, Javier Jiménez , Mario Sequedo| |  | |
-| 11/12 | Victor Tellez| Jose Manuel | Resolución de dudas y corrección de errores practica 3 |Concretar el proceso a seguir y aclarar las soluciones a los errores cometidos | Corregir practica 3 y realizar la reentrega de manera correcta|
+| 20/11 | Victor Tellez, Javier Jiménez , Mario Sequedo| Profesores de la asignatura| Resolución de dudas | Concretar sobre los pasos a seguir|Continuación con el desarrollo del proyecto aplicando las respuestas obtenidas|
+| 27/11 | Victor Tellez, Javier Jiménez , Mario Sequedo| Profesores de la asignatura | Resolución de dudas |Concretar sobre los pasos a seguir |Continuación con el desarrollo del proyecto aplicando las respuestas obtenidas|
+| 4/12 | Victor Tellez| Jose Manuel | Resolución de dudas y corrección de errores practica 3 |Concretar el proceso a seguir y aclarar las soluciones a los errores cometidos | Corregir practica 3 y realizar la reentrega de manera correcta|
