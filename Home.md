@@ -9,11 +9,6 @@ Se indica el modelo de proceso a seguir, pero no se detalla cómo se adapta. Ade
 
 No se incluye información sobre la distribución del aprovechamiento ni de la distribución de tareas
 
-Se debería añadir un diagrama con las relaciones entre requisitos
-
-El documento de project entregado no se adapta a las plantillas indicadas
-
-La duración del proyecto no se adecúa a lo indicado en el enunciado
 
 **PRACTICA  3 REVISAR**
 
