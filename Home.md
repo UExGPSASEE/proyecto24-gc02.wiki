@@ -15,8 +15,6 @@ El documento de project entregado no se adapta a las plantillas indicadas
 
 La duración del proyecto no se adecúa a lo indicado en el enunciado
 
-No se incluyen las actas de las reuniones
-
 **PRACTICA  3 REVISAR**
 
 
